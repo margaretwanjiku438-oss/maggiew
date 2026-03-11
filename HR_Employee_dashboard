@@ -1,0 +1,25 @@
+# HR Employee Analysis Dashboard
+
+This project analyzes HR employee data to understand workforce distribution, salary trends, and departmental performance.
+
+## Tools Used
+- Microsoft Excel
+- Pivot Tables
+- Pivot Charts
+- Slicers
+- Data Cleaning
+
+## Dashboard Features
+- Total Employees KPI
+- Total Salary KPI
+- Average Salary by Department
+- Employees by Region
+- Interactive slicers for filtering
+
+## Dataset Source
+HR dataset obtained from Kaggle.
+
+## Key Insights
+- Some departments have significantly higher salary averages.
+- Employee distribution varies by region.
+- The dashboard allows quick filtering using slicers.
